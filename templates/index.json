@@ -259,9 +259,9 @@
       "type": "image-with-text",
       "settings": {
         "layout": "image_right",
-        "fallback": "amun-gift-burgundy.png",
-        "alt": "AMUN Regenerative Conditioner, Leave-In Conditioner, Shampoo, Tallow Face Balm and Eye Balm on burgundy velvet",
-        "img_style": "flex: 2 1 640px; min-width: 0; width: 100%; height: 600px; object-fit: cover; object-position: center; display: block; background: #4C2028",
+        "fallback": "amun-gift-cafe.png",
+        "alt": "AMUN Regenerative Shampoo, Leave-In Conditioner and Conditioner on a wooden café table between two burgundy coffee cups, with green leaves behind",
+        "img_style": "flex: 2 1 640px; min-width: 0; width: 100%; height: 600px; object-fit: cover; object-position: center; display: block; background: #3a3f2a",
         "heading": "The Gift of Harmony",
         "text": "This season, discover the beauty of giving with intention. Thoughtfully curated collections of AMUN's nutrient-rich hair and skin care, bringing ancient nourishment and modern luxury into the everyday ritual.",
         "button_label": "SHOP THE HOLIDAY BUNDLES",
