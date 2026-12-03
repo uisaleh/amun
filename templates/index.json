@@ -293,7 +293,8 @@
         "heading": "Bundle & Save",
         "text": "Pair your favorites and save on your full wash day ritual.",
         "button_label": "Shop Bundle & Save",
-        "button_link": "/collections/bundle"
+        "button_link": "/collections/bundle",
+        "campaign_fallback": "amun-holiday-hair.png"
       }
     },
     "easy": {
